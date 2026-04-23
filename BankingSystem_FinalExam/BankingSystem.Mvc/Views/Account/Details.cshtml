@@ -1,0 +1,26 @@
+@model BankingSystem.Domain.Models.Account
+@{
+    ViewData["Title"] = "Account Details";
+}
+
+<h2>Account Details</h2>
+
+<div class="card mt-4">
+    <div class="card-header bg-primary text-white">
+        <h5>@Model.AccountNumber (@Model.AccountType)</h5>
+    </div>
+    <div class="card-body">
+        <p><strong>Customer:</strong> @Model.Customer.FirstName @Model.Customer.LastName</p>
+        <p><strong>Email:</strong> @Model.Customer.Email</p>
+        <h4><strong>Current Balance:</strong> <span class="text-success">@Model.Balance.ToString("C")</span></h4>
+        
+        <div class="mt-4">
+            <a asp-controller="Transaction" asp-action="Deposit" asp-route-accountId="@Model.AccountId" class="btn btn-success">Make Deposit</a>
+            <a asp-controller="Transaction" asp-action="Withdraw" asp-route-accountId="@Model.AccountId" class="btn btn-warning">Make Withdrawal</a>
+            <a asp-controller="Transaction" asp-action="History" asp-route-accountId="@Model.AccountId" class="btn btn-secondary">Transaction History</a>
+        </div>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Index" class="btn btn-outline-dark">Back to List</a>
+    </div>
+</div>

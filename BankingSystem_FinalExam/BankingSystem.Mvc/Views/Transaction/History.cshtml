@@ -1,0 +1,50 @@
+@model IEnumerable<dynamic>
+@{
+    ViewData["Title"] = "Transaction History";
+}
+
+<h2>Transaction History</h2>
+<h4 class="text-muted">Account: @ViewBag.AccountNumber</h4>
+
+<table class="table table-striped table-hover mt-4">
+    <thead class="table-dark">
+        <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Balance After</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TransactionDate.ToString("g")</td>
+                <td>
+                    @if(item.TransactionType.ToString() == "Deposit")
+                    {
+                        <span class="badge bg-success">Deposit</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">Withdrawal</span>
+                    }
+                </td>
+                <td>@item.Description</td>
+                <td>@item.Amount.ToString("C")</td>
+                <td>@item.BalanceAfter.ToString("C")</td>
+            </tr>
+        }
+        @if(!Model.Any())
+        {
+            <tr>
+                <td colspan="5" class="text-center">No transactions found.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="mt-3">
+    <a asp-controller="Account" asp-action="Index" class="btn btn-primary">Back to Accounts</a>
+</div>

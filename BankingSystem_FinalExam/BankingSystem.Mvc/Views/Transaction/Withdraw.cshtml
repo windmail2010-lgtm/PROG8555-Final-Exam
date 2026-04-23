@@ -1,0 +1,36 @@
+@model BankingSystem.Domain.DTOs.WithdrawRequest
+@{
+    ViewData["Title"] = "Withdraw";
+}
+
+<h2>Withdraw</h2>
+
+<div class="card mt-4">
+    <div class="card-header bg-warning text-dark">
+        <h5>Withdraw from @ViewBag.AccountNumber</h5>
+    </div>
+    <div class="card-body">
+        <h4>Current Balance: @(((decimal)ViewBag.Balance).ToString("C"))</h4>
+        <hr />
+        <form asp-action="Withdraw" method="post">
+            <div asp-validation-summary="All" class="text-danger mb-3"></div>
+            <input type="hidden" asp-for="AccountId" />
+            
+            <div class="mb-3">
+                <label asp-for="Amount" class="form-label">Withdrawal Amount</label>
+                <div class="input-group">
+                    <span class="input-group-text">$</span>
+                    <input asp-for="Amount" class="form-control" type="number" step="0.01" />
+                </div>
+                <span asp-validation-for="Amount" class="text-danger"></span>
+            </div>
+            
+            <button type="submit" class="btn btn-warning">Confirm Withdrawal</button>
+            <a asp-controller="Account" asp-action="Details" asp-route-id="@Model.AccountId" class="btn btn-outline-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|solutionrelative:bankingsystem.mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423173602_syncmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423173602_syncmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423172655_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423172655_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\bankingsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\bankingsystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\data\\bankingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\data\\bankingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.mvc\\bankingsystem.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|solutionrelative:bankingsystem.mvc\\bankingsystem.mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\dtos\\withdrawrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\dtos\\withdrawrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\dtos\\transactionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\dtos\\transactionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\dtos\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\dtos\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\dtos\\balanceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\dtos\\balanceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{686E2A89-E6CC-F1EF-92BD-457F1A0442F3}|BankingSystem.Mvc\\BankingSystem.Mvc.csproj|solutionrelative:bankingsystem.mvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5552E7-92A7-9916-1A0B-98481A8A56A7}|BankingSystem.Api\\BankingSystem.Api.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.api\\bankingsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC5552E7-92A7-9916-1A0B-98481A8A56A7}|BankingSystem.Api\\BankingSystem.Api.csproj|solutionrelative:bankingsystem.api\\bankingsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423172655_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423172655_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|c:\\share\\final exam\\assignment2_onlineshop\\bankingsystem_finalexam\\bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423173602_syncmodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75D5D6D-8D92-BC91-57FA-73B4E0F3FFBE}|BankingSystem.Domain\\BankingSystem.Domain.csproj|solutionrelative:bankingsystem.domain\\bankingsystem.domain\\migrations\\20260423173602_syncmodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260423173602_SyncModel.Designer.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.Designer.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.Designer.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.Designer.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:38:05.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260423173602_SyncModel.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423173602_SyncModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:37:37.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260423172655_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.Designer.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:35:16.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260423172655_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\BankingSystem.Domain\\Migrations\\20260423172655_InitialCreate.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:27:44.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BankingSystem.Mvc",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\BankingSystem.Mvc.csproj",
+              "RelativeDocumentMoniker": "BankingSystem.Mvc\\BankingSystem.Mvc.csproj",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\BankingSystem.Mvc.csproj",
+              "RelativeToolTip": "BankingSystem.Mvc\\BankingSystem.Mvc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T17:07:02.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WithdrawRequest.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\WithdrawRequest.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\DTOs\\WithdrawRequest.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\WithdrawRequest.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\DTOs\\WithdrawRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:05:25.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransactionResponse.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\TransactionResponse.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\DTOs\\TransactionResponse.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\TransactionResponse.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\DTOs\\TransactionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:05:23.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepositRequest.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\DepositRequest.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\DTOs\\DepositRequest.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\DepositRequest.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\DTOs\\DepositRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:05:21.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BalanceResponse.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\BalanceResponse.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\DTOs\\BalanceResponse.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\DTOs\\BalanceResponse.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\DTOs\\BalanceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:05:08.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BankingDbContext.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\Data\\BankingDbContext.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\Data\\BankingDbContext.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\Data\\BankingDbContext.cs",
+              "RelativeToolTip": "BankingSystem.Domain\\Data\\BankingDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAEwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:04:30.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Mvc\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BankingSystem.Mvc\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T17:04:08.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BankingSystem.Api",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Api\\BankingSystem.Api.csproj",
+              "RelativeDocumentMoniker": "BankingSystem.Api\\BankingSystem.Api.csproj",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Api\\BankingSystem.Api.csproj",
+              "RelativeToolTip": "BankingSystem.Api\\BankingSystem.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T17:02:21.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankingSystem.Domain",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "BankingSystem.Domain\\BankingSystem.Domain.csproj",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Domain\\BankingSystem.Domain.csproj",
+              "RelativeToolTip": "BankingSystem.Domain\\BankingSystem.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T17:02:19.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\Program.cs",
+              "RelativeDocumentMoniker": "BankingSystem.Mvc\\Program.cs",
+              "ToolTip": "C:\\Share\\Final exam\\Assignment2_OnlineShop\\BankingSystem_FinalExam\\BankingSystem.Mvc\\Program.cs",
+              "RelativeToolTip": "BankingSystem.Mvc\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:53:40.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
